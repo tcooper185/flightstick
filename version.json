@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.7/FlightStick.apk",
-  "notes": "Adds automatic update checks."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.8/FlightStick.apk",
+  "notes": "Update reminders repeat after a few days; daily update checks."
 }
