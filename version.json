@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.10/FlightStick.apk",
-  "notes": "Press Select during a spotlight to hold it. Route label clears between spotlights."
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.11/FlightStick.apk",
+  "notes": "Fixes Select-to-hold; checks for updates hourly."
 }
