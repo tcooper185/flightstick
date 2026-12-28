@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.9/FlightStick.apk",
-  "notes": "Spotlights last longer; routes now from Virtual Radar Server."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.10/FlightStick.apk",
+  "notes": "Press Select during a spotlight to hold it. Route label clears between spotlights."
 }
