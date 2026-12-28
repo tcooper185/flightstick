@@ -1,0 +1,6 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.7/FlightStick.apk",
+  "notes": "Adds automatic update checks."
+}
