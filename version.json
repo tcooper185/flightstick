@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.11/FlightStick.apk",
-  "notes": "Fixes Select-to-hold; checks for updates hourly."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.12/FlightStick.apk",
+  "notes": "Roads on the map: Interstates, US and State highways. Menu to turn off."
 }
