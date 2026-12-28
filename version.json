@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.8/FlightStick.apk",
-  "notes": "Update reminders repeat after a few days; daily update checks."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.9/FlightStick.apk",
+  "notes": "Spotlights last longer; routes now from Virtual Radar Server."
 }
