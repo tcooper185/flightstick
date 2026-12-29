@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.13/FlightStick.apk",
-  "notes": "Roads trimmed to Interstates only (Menu for all roads); settings menu scrolls."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://github.com/tcooper185/flightstick/releases/download/v1.15/FlightStick.apk",
+  "notes": "Road labels fixed; version number now shown on screen and in Settings."
 }
